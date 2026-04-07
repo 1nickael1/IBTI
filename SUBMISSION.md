@@ -1,5 +1,10 @@
 # Structured UI Renderer – Submission
 
+## Session timing
+
+- **Start time:** 8:15  
+- **End time:** 9:45  
+
 ## Assumptions & priorities
 
 ### Priority order (implementation sequence)
