@@ -1,0 +1,37 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+@media (min-width: 768px) {
+  :host {
+    padding: 1.5rem 2rem;
+  }
+}
+
+.fixture-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.fixture-toolbar__label {
+  font: var(--tui-typography-body-m);
+  color: var(--tui-text-secondary);
+}
+
+.fixture-toolbar__select {
+  font: var(--tui-typography-body-m);
+  color: var(--tui-text-primary);
+  padding: 0.4rem 0.65rem;
+  border-radius: var(--tui-radius-m);
+  border: 1px solid var(--tui-border-normal);
+  background: var(--tui-background-elevation-1);
+  min-width: 12rem;
+}

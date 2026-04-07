@@ -1,0 +1,9 @@
+/* Tema Taiga UI carregado em angular.json; apenas ajustes mínimos da página */
+body {
+  margin: 0;
+}
+
+app-root {
+  display: block;
+  min-height: 100vh;
+}
